@@ -1,0 +1,85 @@
+# o, a, os, as | Definite articles
+! Spanish el, la, los, las lose their l. Only the vowel stays.
+! “O” is pronounced like Spanish u, and “os” like “us”.
+= el | o | o hotel | the hotel
+= la | a | a praia | the beach
+= los | os | os amigos | the friends
+= las | as | as casas | the houses
+*O* hotel é bom. | The hotel is good. | a, os, as | el hotel, o hotel
+*A* praia é bonita. | The beach is pretty. | o, os, as | la playa, a praia
+*Os* amigos estão aqui. | The friends are here. | o, a, as | los amigos, os amigos
+*As* casas são grandes. | The houses are big. | o, a, os | las casas, as casas
+Eu pago *o* café. | I'm paying for the coffee. | a, os, as | el café, o café
+Onde está *a* chave? | Where is the key? | o, os, as | la llave, a chave
+*O* leite está frio. | The milk is cold. | a, os, as | Careful: la leche, but o leite.
+Eu conheço *as* praias do Rio. | I know the beaches of Rio. | a, o, os | las playas, as praias
+# um, uma | Indefinite articles
+! Un and una get an “m”: um, uma. “Um” is said through the nose, like “ũ”.
+! Uns and umas mean “some, a few”, just like unos and unas.
+= un | um | um café | a coffee
+= una | uma | uma casa | a house
+= unos | uns | uns amigos | a few friends
+= unas | umas | umas flores | some flowers
+Eu quero *um* café. | I want a coffee. | uma, uns, umas | un café, um café
+Eu tenho *uma* pergunta. | I have a question. | um, uns, umas | una pregunta, uma pergunta
+É *um* problema. | It's a problem. | uma, uns, umas | Problema is masculine, just like el problema.
+Eu tenho *uma* casa na praia. | I have a house on the beach. | um, uns, umas | una casa, uma casa
+Eu preciso de *um* táxi. | I need a taxi. | uma, uns, umas | un taxi, um táxi
+*Uma* água, por favor. | A water, please. | um, uns, umas | Always a água, uma água. There is no el agua trick.
+Ela comprou *umas* flores. | She bought some flowers. | um, uma, uns | unas flores, umas flores | algumas
+Eu tenho *uns* amigos no Brasil. | I have a few friends in Brazil. | um, uma, umas | unos amigos, uns amigos | alguns
+# do, da, de | de + article: of, from, whose
+! Spanish only merges del. Portuguese merges de with every article: de + o = do, de + a = da.
+! Countries usually have an article (o Brasil, a Polônia), and cities usually don't (São Paulo). The exception is o Rio.
+! This is also how you say whose something is: o carro da Ana is Ana's car.
+= del | do | o nome do hotel | the name of the hotel
+= de la | da | a porta da casa | the door of the house
+= de los | dos | a casa dos amigos | the friends' house
+= de las | das | o preço das flores | the price of the flowers
+= de | de | uma foto de São Paulo | a photo of São Paulo
+Eu sou *do* Brasil. | I'm from Brazil. | da, de, dos | de + o = do, because it's o Brasil
+Eu sou *da* Polônia. | I'm from Poland. | do, de, das | de + a = da, because it's a Polônia
+Eu sou *de* São Paulo. | I'm from São Paulo. | do, da, dos | A city without an article, so just de.
+A cor *da* casa é bonita. | The colour of the house is pretty. | do, dos, das | de + a = da, because it's a casa
+A porta *do* hotel está aberta. | The hotel door is open. | da, dos, das | de + o = do, like del
+O carro *da* Ana é novo. | Ana's car is new. | do, dos, das | de + a = da, because people say a Ana | de
+O preço *dos* livros é bom. | The price of the books is good. | do, da, das | de + os = dos
+Eu preciso *de* ajuda. | I need help. | do, dos, das | precisar de. No article, so just de.
+# no, na, em | em + article: in, on, at
+! Spanish en is em in Portuguese. It also merges with the article: em + o = no, em + a = na.
+! “No” doesn't mean “no”, it means “in the”. “No” is não.
+! Em um and em uma shrink to num and numa. Both versions are correct.
+= en el | no | no hotel | in the hotel
+= en la | na | na mesa | on the table
+= en los | nos | nos livros | in the books
+= en las | nas | nas ruas | in the streets
+= en un | num | num restaurante | in a restaurant
+= en una | numa | numa casa | in a house
+= en | em | em casa | at home
+Eu moro *no* Brasil. | I live in Brazil. | na, em, nos | em + o = no, because it's o Brasil
+Ela mora *na* Polônia. | She lives in Poland. | no, em, nas | em + a = na, because it's a Polônia
+Eu moro *em* São Paulo. | I live in São Paulo. | no, na, nos | A city without an article, so just em.
+O livro está *na* mesa. | The book is on the table. | no, nos, nas | em + a = na, because it's a mesa
+Nós estamos *no* hotel. | We're at the hotel. | na, nos, nas | em + o = no
+Tem muita gente *nas* ruas. | There are a lot of people in the streets. | no, na, nos | em + as = nas
+Ele trabalha *num* restaurante. | He works in a restaurant. | numa, na, nas | em + um = num | em um
+Eu estou *em* casa. | I'm at home. | no, nos, nas | Em casa has no article, like en casa.
+# ao, à, pelo, com | Where to, what for, with whom
+! A + o = ao, just like al. A + a = à, with the accent leaning the other way. It is pronounced simply “a”.
+! Por + o = pelo, por + a = pela. They mean “through, along, for”.
+! Para is “for” and “to”. In speech you will almost always hear pra.
+= al | ao | ao mercado | to the market
+= a la | à | à praia | to the beach
+= a las | às | às oito | at eight
+= por el | pelo | pelo café | for the coffee
+= por la | pela | pela praia | along the beach
+= para | para | para você | for you
+= con | com | com leite | with milk
+Eu vou *ao* mercado. | I'm going to the market. | à, aos, às | a + o = ao, like al | para o, pro
+Eu vou *à* praia. | I'm going to the beach. | ao, aos, às | a + a = à, like a la | para a, pra
+O trem chega *às* oito. | The train arrives at eight. | ao, aos, à | a + as = às, like a las ocho
+Nós andamos *pela* praia. | We're walking along the beach. | pelo, pelos, pelas | por + a = pela | na
+Obrigado *pelo* café. | Thank you for the coffee. | pela, pelos, pelas | por + o = pelo
+Este presente é *para* você. | This present is for you. | por, com, em | para, the same as in Spanish | pra
+Eu quero café *com* leite. | I want coffee with milk. | de, para, por | con, com
+Eu falo *com* a Ana. | I'm talking to Ana. | de, em, por | Com doesn't merge with the article.

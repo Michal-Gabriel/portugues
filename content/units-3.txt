@@ -1,0 +1,270 @@
+# Belo Horizonte | Clothes and colours | What you're wearing
+? Colours ending in -a don't change for gender: um carro rosa, laranja, cinza. The others do: vermelho, vermelha. Spanish rojo sounds like Portuguese roxo, and that is purple.
+a roupa | clothes, clothing | la ropa | Eu preciso de *roupa* nova. | I need new clothes.
+a camisa | shirt | la camisa | A *camisa* branca é bonita. | The white shirt is pretty. | A T-shirt is camiseta.
+a calça | trousers, pants | el pantalón | Esta *calça* é muito longa. | These trousers are very long. | calza=tights
+o sapato | shoe | el zapato | O *sapato* é pequeno para mim. | The shoe is too small for me.
+o vestido | dress | el vestido | O *vestido* dela é azul. | Her dress is blue.
+o casaco | coat, jacket | el abrigo / la chaqueta | Leva um *casaco*, está frio. | Take a coat, it's cold. | abrigo in Portuguese means “shelter”.
+o chapéu | hat | el sombrero | O meu avô sempre usa *chapéu*. | My grandfather always wears a hat.
+a saia | skirt | la falda | Ela comprou uma *saia* preta. | She bought a black skirt. | falda means nothing in Portuguese, and fralda is a nappy.
+a meia | sock | el calcetín | Cadê a minha outra *meia*? | Where's my other sock? | The same word as “half”. | media=average, stocking
+os óculos | glasses (eyewear) | las gafas / los lentes | Eu não vejo nada sem os *óculos*. | I can't see anything without my glasses.
+a bolsa | handbag, purse | el bolso | A *bolsa* está na cadeira. | The handbag is on the chair. | bolsa=only a plain bag or the stock exchange
+o relógio | watch, clock | el reloj | O meu *relógio* parou. | My watch has stopped.
+vestir | to wear, put on | vestir / ponerse | O que eu vou *vestir* hoje? | What am I going to wear today? | visto, veste, vestimos, vestem.
+branco | white | blanco | O cavalo é *branco*. | The horse is white. | bl is br.
+preto | black | negro | Eu quero um café *preto*. | I want a black coffee. | prieto=tight
+vermelho | red | rojo | O carro *vermelho* é dele. | The red car is his. | bermejo=reddish
+azul | blue | azul | O mar é *azul*. | The sea is blue. | Plural: azuis.
+verde | green | verde | A camisa do time é *verde*. | The team's shirt is green.
+amarelo | yellow | amarillo | A camisa do Brasil é *amarela*. | The Brazil shirt is yellow.
+a cor | colour | el color | Qual é a sua *cor* preferida? | What's your favourite colour? | color, dolor are cor, dor. Feminine.
+rosa | pink | rosa | Ela tem uma bolsa *rosa*. | She has a pink handbag. | Never changes.
+marrom | brown | marrón | O cachorro é *marrom*. | The dog is brown.
+cinza | grey | gris | O céu está *cinza* hoje. | The sky is grey today. | Literally “ash”, like ceniza.
+escuro | dark | oscuro | O quarto está muito *escuro*. | The room is very dark.
+claro | light (colour), clear | claro | Azul *claro* é bonito. | Light blue is pretty. | Claro! for “of course” works as in Spanish.
+# Vitória | Phone and media | Call, write, watch
+? Assistir is a trap: it means “to watch”, not “to attend”. Assisti um filme. “To download” is baixar, and on WhatsApp (zap) people write: me manda mensagem, “send me a message”.
+o telefone | telephone, phone | el teléfono | O *telefone* está tocando. | The phone is ringing.
+o celular | mobile phone, cell phone | el móvil / celular | O meu *celular* caiu na água. | My phone fell in the water.
+ligar | to call (phone), turn on | llamar / encender | Eu *ligo* para você à noite. | I'll call you tonight. | ligar=to flirt, pick up
+desligar | to turn off, hang up | apagar / colgar | *Desliga* a televisão, por favor. | Turn off the TV, please.
+a mensagem | message | el mensaje | Você recebeu a minha *mensagem*? | Did you get my message? | -aje is -agem, feminine.
+mandar | to send, order (command) | enviar / mandar | Me *manda* a foto. | Send me the photo.
+receber | to receive, get | recibir | Eu *recebi* uma carta. | I received a letter.
+enviar | to send | enviar | Vou *enviar* o contrato hoje. | I'll send the contract today. | More formal than mandar.
+a internet | internet | el internet | A *internet* não funciona. | The internet isn't working.
+a foto | photo | la foto | Vamos tirar uma *foto*! | Let's take a photo! | tirar foto = sacar una foto.
+a câmera | camera | la cámara | A *câmera* do celular é boa. | The phone's camera is good.
+o filme | film, movie | la película | O *filme* começa às oito. | The film starts at eight. | In Brazil película is a screen protector.
+a música | music, song | la música / canción | Eu adoro esta *música*. | I love this song. | Uma música is “a song”.
+a televisão | television, TV | la televisión | O meu pai dorme na frente da *televisão*. | My dad falls asleep in front of the TV. | In speech: tevê.
+o jornal | newspaper | el periódico | O meu avô lê o *jornal* todo dia. | My grandfather reads the newspaper every day. | jornal is also the TV news. | jornal=day's wage
+a notícia | news, piece of news | la noticia | Eu tenho uma boa *notícia*. | I have good news.
+a história | story, history | la historia | Conta essa *história* para mim! | Tell me that story!
+a imagem | image, picture | la imagen | A *imagem* não está boa. | The picture isn't good.
+a senha | password | la contraseña | Qual é a *senha* do wi-fi? | What's the wi-fi password? | seña=sign, gesture
+o site | website | el sitio web | O *site* não abre. | The website won't open. | Pronounced “SIGH-chee”.
+baixar | to download, lower | descargar / bajar | Eu vou *baixar* o aplicativo. | I'm going to download the app. | “To go down” is descer. | bajar=to go down
+alô | hello (on the phone) | ¿aló? / ¿diga? | *Alô*, quem fala? | Hello, who's speaking? | Only on the phone.
+assistir | to watch | ver / mirar | Vamos *assistir* um filme? | Shall we watch a film? | asistir=to attend, be present
+escutar | to listen | escuchar | Eu gosto de *escutar* música. | I like listening to music.
+tocar | to touch, play (an instrument) | tocar | Ele *toca* piano muito bem. | He plays the piano very well.
+# Porto Seguro | In the city | Streets, services, police
+? The ending -ería is -aria: panadería is padaria, librería is livraria. In Spanish policía can be the person or the institution. Here a polícia is the institution, and the person is o policial.
+o banco | bank, bench | el banco | O *banco* abre às dez. | The bank opens at ten.
+a igreja | church | la iglesia | A *igreja* é muito antiga. | The church is very old. | gl is gr.
+a praça | square (in a town) | la plaza | As crianças brincam na *praça*. | The children play in the square. | pl is pr.
+o parque | park | el parque | Eu corro no *parque*. | I run in the park.
+a farmácia | pharmacy | la farmacia | Tem uma *farmácia* aqui perto? | Is there a pharmacy near here?
+a padaria | bakery | la panadería | Eu tomo café na *padaria*. | I have breakfast at the bakery. | In Brazil it is also a breakfast bar.
+a biblioteca | library | la biblioteca | A *biblioteca* fecha às seis. | The library closes at six.
+o museu | museum | el museo | O *museu* fica no centro. | The museum is in the centre.
+o cinema | cinema | el cine | Vamos ao *cinema* hoje? | Shall we go to the cinema today?
+o teatro | theatre | el teatro | Ela trabalha no *teatro*. | She works at the theatre.
+a esquina | corner (street) | la esquina | O bar fica na *esquina*. | The bar is on the corner.
+o bairro | neighbourhood | el barrio | Eu gosto muito deste *bairro*. | I really like this neighbourhood.
+o centro | centre, downtown | el centro | Como eu chego no *centro*? | How do I get to the centre?
+o trânsito | traffic | el tráfico | O *trânsito* em São Paulo é horrível. | The traffic in São Paulo is horrible.
+o sinal | signal, sign, traffic light | la señal / el semáforo | O *sinal* está vermelho. | The light is red. | Masculine in Portuguese.
+o metrô | metro, underground | el metro | O *metrô* é mais rápido. | The metro is faster. | metrô is the underground, metro is the unit of length.
+o posto | petrol station, post | la gasolinera / el puesto | Tem um *posto* na estrada. | There's a petrol station on the road.
+a gasolina | petrol, gasoline | la gasolina | A *gasolina* está cara. | Petrol is expensive.
+o correio | post office, mail | el correo | O *correio* já fechou. | The post office is already closed.
+a polícia | police | la policía | Chama a *polícia*! | Call the police!
+o policial | police officer | el policía | O *policial* ajudou a gente. | The police officer helped us.
+o bombeiro | firefighter | el bombero | O *bombeiro* salvou o gato. | The firefighter saved the cat. | -ero is -eiro.
+o ladrão | thief | el ladrón | O *ladrão* fugiu. | The thief ran away. | -ón is -ão.
+roubar | to steal, rob | robar | *Roubaram* o meu celular. | They stole my phone.
+o perigo | danger | el peligro | Cuidado, *perigo*! | Careful, danger!
+# Trancoso | Free time | Ball, dance, guitar
+? Jogar is playing a game with rules (football, cards), brincar is a child's play or a joke, tocar is playing an instrument. So Spanish jugar splits into two words. Tô brincando! means “I'm joking!”.
+jogar | to play (a game), throw | jugar | Você *joga* futebol? | Do you play football?
+brincar | to play (for fun), joke | jugar / bromear | As crianças querem *brincar*. | The children want to play. | brincar=to jump
+dançar | to dance | bailar / danzar | Você quer *dançar* comigo? | Do you want to dance with me?
+cantar | to sing | cantar | Ela *canta* muito bem. | She sings very well.
+nadar | to swim | nadar | Eu não sei *nadar*. | I can't swim.
+o jogo | game, match | el juego / partido | O *jogo* começa às quatro. | The match starts at four.
+a bola | ball | la pelota / el balón | O cachorro pegou a *bola*. | The dog caught the ball.
+o time | team (sports) | el equipo | Qual é o seu *time*? | What's your team? | From English team, pronounced “CHEE-mee”.
+o futebol | football, soccer | el fútbol | Todo mundo gosta de *futebol* aqui. | Everyone likes football here.
+ganhar | to win, earn, get | ganar | O nosso time *ganhou*! | Our team won! | Also “to receive as a gift”.
+a festa | party | la fiesta | A *festa* é na casa da Ana. | The party is at Ana's house.
+o aniversário | birthday, anniversary | el cumpleaños / aniversario | Feliz *aniversário*! | Happy birthday! | aniversario=only an anniversary
+o presente | present, gift | el regalo / presente | Este *presente* é para você. | This present is for you.
+o convite | invitation | la invitación | Obrigado pelo *convite*! | Thank you for the invitation!
+convidar | to invite | invitar | Eu quero *convidar* os vizinhos. | I want to invite the neighbours. | “It's on me” is é por minha conta.
+o feriado | public holiday | el feriado / festivo | Amanhã é *feriado*. | Tomorrow is a public holiday.
+as férias | holidays, vacation | las vacaciones | Eu estou de *férias*. | I'm on holiday. | ferias=fairs
+descansar | to rest | descansar | Você precisa *descansar*. | You need to rest.
+passear | to go for a walk, go out | pasear | A gente vai *passear* no parque. | We're going for a walk in the park.
+o violão | guitar | la guitarra | Ele toca *violão* na praia. | He plays the guitar on the beach. | Guitarra is an electric guitar. | violón=double bass
+a piada | joke | el chiste | Ele sempre conta a mesma *piada*. | He always tells the same joke.
+engraçado | funny | gracioso | O filme é muito *engraçado*. | The film is very funny. | engrasado=greased
+divertido | fun, entertaining | divertido | A festa foi muito *divertida*. | The party was a lot of fun.
+a diversão | fun, entertainment | la diversión | A praia é pura *diversão*. | The beach is pure fun.
+o ingresso | ticket (for an event) | la entrada | O *ingresso* custa vinte reais. | The ticket costs twenty reais. | For travel: passagem. For a concert: ingresso. | ingreso=income, entry
+# Salvador | What are they like? | Character and looks
+? Esquisito means “strange”, so don't praise food with it. “Exquisite” is delicioso. To apologise for the slip say: Desculpa, foi mal!
+inteligente | intelligent, smart | inteligente | Ela é muito *inteligente*. | She is very intelligent.
+burro | stupid, donkey | tonto / burro | Eu não sou *burro*! | I'm not stupid!
+bobo | silly, fool | tonto / bobo | Não seja *bobo*! | Don't be silly!
+simpático | nice, friendly | simpático | O garçom é *simpático*. | The waiter is friendly.
+gentil | kind | amable | Você é muito *gentil*. | You are very kind. | gentil=gentile, pagan
+educado | polite, well-mannered | educado | O menino é muito *educado*. | The boy is very polite.
+sério | serious | serio | Você está falando *sério*? | Are you serious?
+lindo | beautiful, gorgeous | lindo | O Rio é *lindo* à noite. | Rio is beautiful at night.
+corajoso | brave | valiente | Você foi muito *corajoso*. | You were very brave.
+preguiçoso | lazy | perezoso | O meu gato é *preguiçoso*. | My cat is lazy. | Uma preguiça is a sloth, the one in the tree.
+honesto | honest | honesto / honrado | Ela é uma pessoa *honesta*. | She is an honest person.
+rico | rich | rico | Eu não sou *rico*. | I'm not rich. | Food is gostoso, not rico. | rico=tasty
+pobre | poor | pobre | A família dela era *pobre*. | Her family was poor.
+famoso | famous | famoso | Ele é um cantor *famoso*. | He is a famous singer.
+estranho | strange, odd | extraño / raro | Que barulho *estranho*! | What a strange noise! | “I miss you” is estou com saudade, not estranho.
+esquisito | weird, strange | raro | Esse peixe tem um gosto *esquisito*. | This fish tastes weird. | exquisito=exquisite
+louco | crazy, mad | loco | Você está *louco*? | Are you crazy?
+normal | normal | normal | Isso é *normal* aqui. | That's normal here.
+perfeito | perfect | perfecto | O dia foi *perfeito*. | The day was perfect. | -ecto is -eito.
+gordo | fat | gordo | O gato dela é *gordo*. | Her cat is fat.
+magro | thin, slim | flaco / delgado | O cachorro está muito *magro*. | The dog is very thin.
+bêbado | drunk | borracho | Ele está *bêbado*. | He is drunk. | Borracha is an eraser.
+loiro | blond | rubio | A menina *loira* é minha prima. | The blond girl is my cousin. | ruivo is “red-haired”, not rubio.
+simples | simple | simple / sencillo | A resposta é *simples*. | The answer is simple. | Never changes: uma ideia simples, ideias simples.
+chato | boring, annoying | aburrido / pesado | Que filme *chato*! | What a boring film! | chato=flat (of a nose)
+# Aracaju | The mind at work | Think, choose, explain
+? The subjunctive works as in Spanish and in the same places: Eu quero que você venha = quiero que vengas. The difference: after se there is a separate future form: se você quiser, quando eu puder.
+a razão | reason, being right | la razón | Você tem *razão*. | You're right. | -ón is -ão. Ter razão = tener razón.
+a culpa | fault, guilt | la culpa | A *culpa* não é minha. | It's not my fault.
+a opinião | opinion | la opinión | Qual é a sua *opinião*? | What's your opinion?
+a decisão | decision | la decisión | Foi uma *decisão* difícil. | It was a difficult decision. | -sión is -são.
+decidir | to decide | decidir | Eu ainda não *decidi*. | I haven't decided yet.
+escolher | to choose | elegir / escoger | Você pode *escolher* o filme. | You can choose the film. | escolho, escolhe.
+a maneira | way, manner | la manera | Eu gosto da *maneira* como você fala. | I like the way you speak.
+concordar | to agree | estar de acuerdo | Eu *concordo* com você. | I agree with you.
+discutir | to argue, discuss | discutir | Eu não quero *discutir* agora. | I don't want to argue now.
+explicar | to explain | explicar | Você pode *explicar* de novo? | Can you explain again?
+a dúvida | doubt | la duda | Eu tenho uma *dúvida*. | I have a doubt. | Also used for “I have a question”. Sem dúvida! = ¡sin duda!
+duvidar | to doubt | dudar | Eu *duvido*! | I doubt it!
+imaginar | to imagine | imaginar(se) | *Imagina* uma praia vazia. | Imagine an empty beach. | Imagina! is also “don't mention it”.
+perceber | to notice, realise | darse cuenta | Eu não *percebi* o erro. | I didn't notice the mistake. | percibir=to perceive with the senses
+o motivo | reason, motive | el motivo | Qual é o *motivo* da viagem? | What's the reason for the trip?
+a causa | cause | la causa | Ninguém sabe a *causa* do acidente. | Nobody knows the cause of the accident. | por causa de = a causa de.
+o exemplo | example | el ejemplo | Me dá um *exemplo*. | Give me an example. | At the start of a word ex- before a vowel sounds like “ez”.
+a diferença | difference | la diferencia | Qual é a *diferença*? | What's the difference? | -encia is often -ença.
+a solução | solution | la solución | A gente precisa de uma *solução*. | We need a solution.
+resolver | to solve, sort out | resolver | Eu vou *resolver* isso hoje. | I'm going to sort this out today.
+a questão | issue, question (matter) | la cuestión | É uma *questão* de tempo. | It's a question of time.
+possível | possible | posible | Isso não é *possível*. | That's not possible. | -ble is -vel.
+impossível | impossible | imposible | Nada é *impossível*. | Nothing is impossible.
+óbvio | obvious | obvio | A resposta é *óbvia*. | The answer is obvious.
+verdadeiro | true, real | verdadero | Ele é um amigo *verdadeiro*. | He is a true friend. | -ero is -eiro.
+# Maceió | Kitchen and bathroom | Everyday things at home
+? Tomar does a hundred jobs: tomar banho (to shower), tomar café (to have coffee or breakfast), tomar remédio (to take medicine), tomar cuidado (to be careful). Reflexive verbs lose the pronoun: sento, levanto, acordo, without me.
+tomar | to take, drink, have | tomar | Eu *tomo* café de manhã. | I have coffee in the morning. | You “catch” a bus: pegar o ônibus.
+o banho | bath, shower | el baño / la ducha | Eu tomo *banho* de noite. | I shower at night. | baño=bathroom
+funcionar | to work (function) | funcionar | O fogão não *funciona*. | The stove doesn't work.
+a toalha | towel | la toalla | Cadê a minha *toalha*? | Where's my towel? | ll inside a word is lh.
+o lixo | rubbish, trash | la basura | Você pode levar o *lixo*? | Can you take out the rubbish? | x sounds like “sh” here.
+arrumar | to tidy up, fix | ordenar / arreglar | Eu preciso *arrumar* o quarto. | I need to tidy up the room.
+a bagunça | mess | el desorden | Que *bagunça*! | What a mess!
+consertar | to repair, fix | arreglar / reparar | Ele *consertou* a geladeira. | He repaired the fridge. | concertar=to arrange, agree
+quebrar | to break | romper / quebrar | Quem *quebrou* o copo? | Who broke the glass?
+acender | to light, switch on | encender | *Acende* a luz, por favor. | Turn on the light, please.
+apagar | to switch off, erase | apagar / borrar | *Apaga* a luz antes de sair. | Turn off the light before leaving.
+sentar | to sit down | sentarse | Posso *sentar* aqui? | Can I sit here? | No reflexive pronoun.
+levantar | to get up, lift | levantar(se) | Eu *levanto* às seis. | I get up at six.
+deitar | to lie down | acostarse | Eu vou *deitar* um pouco. | I'm going to lie down for a bit.
+doce | sweet | dulce | O café está muito *doce*. | The coffee is very sweet.
+molhado | wet | mojado | O chão está *molhado*. | The floor is wet. | j is lh.
+seco | dry | seco | A toalha já está *seca*. | The towel is already dry.
+cozinhar | to cook | cocinar | Você gosta de *cozinhar*? | Do you like cooking?
+cortar | to cut | cortar | *Corta* o pão, por favor. | Cut the bread, please.
+a caixa | box | la caja | O que tem na *caixa*? | What's in the box? | O caixa, masculine, is the checkout in a shop.
+a panela | pot, pan | la olla | A *panela* está quente! | The pot is hot!
+o forno | oven | el horno | O bolo está no *forno*. | The cake is in the oven. | h at the start is f.
+o fogão | stove, cooker | la cocina / estufa | O *fogão* é novo. | The stove is new. | fogón=hearth
+a batata | potato | la patata / papa | Eu quero *batata* frita. | I want French fries. | batata frita = patatas fritas.
+a cebola | onion | la cebolla | Eu choro quando corto *cebola*. | I cry when I cut onions. | Here ll is simplified to l.
+# Recife | Fruit, weather, zoo | Tastes and seasons
+? Weather uses estar or fazer: Está frio, faz calor. The seasons are the reverse of Europe: Brazilian summer starts in December, so Christmas is spent at the beach.
+o alho | garlic | el ajo | Eu gosto de *alho* na comida. | I like garlic in food. | j is lh.
+o tomate | tomato | el tomate | O *tomate* está maduro. | The tomato is ripe.
+a banana | banana | el plátano / la banana | O macaco come *banana*. | The monkey eats a banana.
+a laranja | orange (fruit) | la naranja | O suco de *laranja* é gostoso. | The orange juice is tasty. | n at the start turned into l.
+a maçã | apple | la manzana | Eu como uma *maçã* por dia. | I eat an apple a day.
+o limão | lime, lemon | la lima / el limón | Peixe com *limão* é muito bom. | Fish with lime is very good. | In Brazil it is a green lime by default.
+o bolo | cake | el pastel / la torta | A minha avó fez um *bolo*. | My grandma made a cake. | Pastel is a fried pastry from the market.
+o chocolate | chocolate | el chocolate | As crianças adoram *chocolate*. | Children love chocolate.
+o verão | summer | el verano | No *verão* a praia fica cheia. | In summer the beach gets full. | -ano is -ão.
+o inverno | winter | el invierno | O *inverno* aqui não é frio. | Winter here isn't cold.
+a primavera | spring (season) | la primavera | As flores nascem na *primavera*. | Flowers grow in spring.
+o clima | climate | el clima | O *clima* do Brasil é quente. | Brazil's climate is hot.
+a tempestade | storm | la tormenta / tempestad | A *tempestade* chegou de noite. | The storm came at night.
+o gelo | ice | el hielo | Um suco sem *gelo*, por favor. | A juice without ice, please.
+o ar | air | el aire | O *ar* da montanha é bom. | The mountain air is good. | ar-condicionado is air conditioning.
+a areia | sand | la arena | A *areia* está muito quente. | The sand is very hot. | n between vowels disappears.
+a onda | wave | la ola / onda | Que *onda* grande! | What a big wave!
+o lago | lake | el lago | A gente nadou no *lago*. | We swam in the lake.
+o ouro | gold | el oro | O anel é de *ouro*. | The ring is made of gold.
+o campo | field, countryside | el campo | Eles moram no *campo*. | They live in the countryside.
+a fazenda | farm | la granja / hacienda | O meu tio tem uma *fazenda*. | My uncle has a farm. | h at the start is f.
+o leão | lion | el león | O *leão* dorme de dia. | The lion sleeps during the day.
+o macaco | monkey | el mono | O *macaco* subiu na árvore. | The monkey climbed the tree.
+a cobra | snake | la serpiente / culebra | Eu tenho medo de *cobra*. | I'm afraid of snakes. | Any snake, not just a cobra.
+o barco | boat | el barco | O *barco* sai às nove. | The boat leaves at nine.
+# Olinda | State and people | Law, politics, war and peace
+? The plural of words in -ão has three versions, and Spanish tells you which: -ones is -ões (eleições), -anos is -ãos (mãos, irmãos), -anes is -ães (pães, alemães).
+o governo | government | el gobierno | O *governo* mudou a lei. | The government changed the law. | b is v.
+o presidente | president | el presidente | O *presidente* fala hoje à noite. | The president speaks tonight.
+a lei | law | la ley | A *lei* é igual para todos. | The law is the same for everyone.
+o direito | right (entitlement), law (field) | el derecho | Eu tenho *direito* a férias. | I have the right to a holiday. | ch is it.
+a guerra | war | la guerra | A *guerra* acabou. | The war is over.
+a paz | peace | la paz | Me deixa em *paz*! | Leave me in peace!
+o exército | army | el ejército | O irmão dele está no *exército*. | His brother is in the army. | x sounds like “z” here.
+o soldado | soldier | el soldado | O *soldado* voltou para casa. | The soldier came back home.
+a liberdade | freedom | la libertad | A *liberdade* não tem preço. | Freedom has no price. | -tad and -dad are -dade.
+a justiça | justice | la justicia | O povo quer *justiça*. | The people want justice. | -icia is often -iça.
+o povo | the people, nation | el pueblo | O *povo* brasileiro é alegre. | The Brazilian people are cheerful. | pueblo=village, small town
+a sociedade | society | la sociedad | A *sociedade* está mudando. | Society is changing.
+o mundo | world | el mundo | Eu quero conhecer o *mundo*. | I want to see the world. | todo mundo means “everyone”.
+a política | politics, policy | la política | Eles sempre falam de *política*. | They always talk about politics.
+a segurança | security, safety | la seguridad | A *segurança* é importante. | Safety is important.
+votar | to vote | votar | Em quem você vai *votar*? | Who are you going to vote for? | votar em, not por.
+o rei | king | el rey | O *rei* do futebol é o Pelé. | The king of football is Pelé.
+o estado | state | el estado | São Paulo é um *estado* rico. | São Paulo is a rich state.
+a prisão | prison, arrest | la prisión / cárcel | O ladrão está na *prisão*. | The thief is in prison.
+o crime | crime | el crimen | Isso não é *crime*. | That's not a crime.
+o juiz | judge, referee | el juez / árbitro | O *juiz* não viu a falta. | The referee didn't see the foul. | Both in court and on the pitch.
+o advogado | lawyer | el abogado | Eu quero falar com o meu *advogado*. | I want to speak to my lawyer.
+o prefeito | mayor | el alcalde | O *prefeito* abriu a escola nova. | The mayor opened the new school. | prefecto=prefect
+a idade | age | la edad | Qual é a *idade* dele? | How old is he? | Everyday version: quantos anos ele tem?
+a arma | weapon, gun | el arma | A polícia encontrou a *arma*. | The police found the weapon.
+# João Pessoa | Life events | Be born, happen, deserve
+? Dever means “must” and “to owe”, but the everyday “I have to” is ter que or precisar: tenho que ir. Deve ser ele expresses a guess: it must be him, deber de ser él.
+nascer | to be born | nacer | Eu *nasci* na Polônia. | I was born in Poland.
+morrer | to die | morir | O meu avô *morreu* no ano passado. | My grandfather died last year. | Double r sounds like English h.
+viver | to live (be alive) | vivir | Ela *vive* bem com pouco. | She lives well on little.
+crescer | to grow, grow up | crecer | Eu *cresci* em uma cidade pequena. | I grew up in a small town.
+casar | to get married | casarse | Eles vão *casar* em maio. | They're getting married in May. | casar com, without a reflexive pronoun.
+existir | to exist | existir | Isso não *existe*! | That doesn't exist!
+acontecer | to happen | pasar / suceder | O que *aconteceu*? | What happened?
+parecer | to seem, look like | parecer | Você *parece* cansado. | You look tired.
+aparecer | to appear, show up | aparecer | Ele *apareceu* sem avisar. | He showed up without warning.
+desaparecer | to disappear | desaparecer | O gato *desapareceu*. | The cat disappeared. | You'll hear sumiu more often, from sumir.
+permitir | to allow, permit | permitir | O hotel não *permite* animais. | The hotel doesn't allow animals.
+mentir | to lie (tell lies) | mentir | Não *mente* para mim! | Don't lie to me!
+oferecer | to offer | ofrecer | Ela me *ofereceu* um café. | She offered me a coffee.
+aceitar | to accept | aceptar | Vocês *aceitam* cartão? | Do you accept cards? | aceitar=to oil
+partir | to depart, leave | partir | O trem *parte* às dez. | The train departs at ten. | a partir de = a partir de.
+prometer | to promise | prometer | Eu *prometo*! | I promise!
+cumprir | to keep (a promise), fulfil | cumplir | Ele sempre *cumpre* o que promete. | He always keeps his promises. | “I'm turning 30” is faço trinta anos. pl is pr.
+merecer | to deserve | merecer | Você *merece* férias. | You deserve a holiday.
+dever | should, must, to owe | deber | Você *deve* dormir mais. | You should sleep more.
+faltar | to be missing, lacking | faltar | *Faltam* cinco minutos. | Five minutes left.
+odiar | to hate | odiar | Eu *odeio* acordar cedo. | I hate waking up early. | odeio, odeia, odiamos, odeiam.
+servir | to serve, be used for | servir | Para que *serve* isso? | What is this for?
+valer | to be worth | valer | Não *vale* a pena. | It's not worth it. | valer a pena = valer la pena.
+trocar | to exchange, swap | cambiar | Eu quero *trocar* dinheiro. | I want to exchange money.
+guardar | to keep, put away | guardar | Eu *guardo* o dinheiro no banco. | I keep my money in the bank.

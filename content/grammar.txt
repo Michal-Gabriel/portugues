@@ -1,0 +1,584 @@
+# 1 | To be: ser and estar
+= person | *ser | *estar | Spanish
+eu | sou | estou | soy, estoy
+você | é | está | eres, estás
+ele, ela | é | está | es, está
+a gente (we) | é | está | somos, estamos
+nós | somos | estamos | somos, estamos
+vocês | são | estão | sois, estáis
+eles, elas | são | estão | son, están
+> In speech estou and está shrink to tô and tá.
+# 1 | When ser, when estar
+= situation | *Brazilian | Spanish | English
+who, where from | Eu sou da Polônia. | Soy de Polonia. | I'm from Poland.
+always like this | A praia é bonita. | La playa es bonita. | The beach is pretty.
+in what state | Eu estou bem. | Estoy bien. | I'm fine.
+where a person is | Ela está em casa. | Está en casa. | She's at home.
+where a building is | O hotel é aqui. | El hotel está aquí. | The hotel is here.
+> Only the last row differs: a place that doesn't move takes ser or ficar.
+# 2 | Personal pronouns
+= English | *Brazilian | Spanish
+I | eu | yo
+you | você | tú, usted
+he, she | ele, ela | él, ella
+we | a gente, nós | nosotros
+you (plural) | vocês | vosotros, ustedes
+they | eles, elas | ellos, ellas
+> There are only four different verb endings: eu, você (also ele, ela, a gente), nós, vocês (also eles, elas).
+# 2 | This, that, it
+= English | *masculine | *feminine | Spanish
+this, near me | este | esta | este, esta
+that, near you | esse | essa | ese, esa
+that, over there | aquele | aquela | aquel, aquella
+this, that (a thing) | isto, isso | isto, isso | esto, eso
+> In speech este and esse get mixed up. Esse and isso will do almost always.
+# 3 | Present tense: regular verbs
+= person | *falar | *comer | *abrir | Spanish
+eu | falo | como | abro | hablo, como, abro
+você, ele, a gente | fala | come | abre | habla, come, abre
+nós | falamos | comemos | abrimos | hablamos, comemos, abrimos
+vocês, eles | falam | comem | abrem | hablan, comen, abren
+> Final -am and -em are nasal.
+# 3 | The most important irregular verbs
+= verb | *eu | *você, ele | *nós | *eles | Spanish
+ter (to have) | tenho | tem | temos | têm | tener
+querer (to want) | quero | quer | queremos | querem | querer
+poder (can) | posso | pode | podemos | podem | poder
+fazer (to do) | faço | faz | fazemos | fazem | hacer
+ir (to go) | vou | vai | vamos | vão | ir
+saber (to know) | sei | sabe | sabemos | sabem | saber
+dizer (to say) | digo | diz | dizemos | dizem | decir
+# 4 | Preposition plus article
+= preposition | *+ o | *+ a | *+ os | *+ as | Spanish
+de (of, from) | do | da | dos | das | del, de la
+em (in, on) | no | na | nos | nas | en el, en la
+a (to) | ao | à | aos | às | al, a la
+por (by, through) | pelo | pela | pelos | pelas | por el, por la
+> Com and para don't merge: com o, para a. In speech para a shrinks to pra.
+# 4 | Questions
+= English | *Brazilian | Spanish
+who? | quem? | ¿quién?
+what? | o que? | ¿qué?
+where? | onde? | ¿dónde?
+where to? | para onde? | ¿adónde?
+when? | quando? | ¿cuándo?
+how much? | quanto? | ¿cuánto?
+which? what? | qual? | ¿cuál?
+how? | como? | ¿cómo?
+why? | por que? | ¿por qué?
+because | porque | porque
+> The word order stays the same, your tone is enough: Você fala inglês?
+# 5 | My, your, his
+= English | *masculine | *feminine | Spanish
+my | o meu | a minha | mi
+your | o seu | a sua | tu, su
+his | o carro dele | a casa dele | su (de él)
+her | o carro dela | a casa dela | su (de ella)
+our | o nosso | a nossa | nuestro, nuestra
+their | o carro deles | a casa deles | su (de ellos)
+> The plural adds -s: os meus, as minhas. Meu agrees with the thing, dele with the owner.
+# 6 | Me, you, him
+= English | *Brazilian | Spanish
+I love you | te amo, eu te amo | te quiero
+tell me | me fala | dime
+I'll tell you | vou te falar | voy a decirte
+I saw him | eu vi ele | lo vi
+I told her | eu falei para ela | le dije
+for me | para mim | para mí
+with me | comigo | conmigo
+with you | com você | contigo
+> In writing you will see eu o vi and eu lhe disse. Hardly anyone says that in everyday speech.
+# 7 | From 1 to 20
+= number | *Brazilian | Spanish
+1 | um, uma | uno, una
+2 | dois, duas | dos
+3, 4, 5 | três, quatro, cinco | tres, cuatro, cinco
+6, 7, 8 | seis, sete, oito | seis, siete, ocho
+9, 10 | nove, dez | nueve, diez
+11, 12, 13 | onze, doze, treze | once, doce, trece
+14, 15 | catorze, quinze | catorce, quince
+16, 17 | dezesseis, dezessete | dieciséis, diecisiete
+18, 19 | dezoito, dezenove | dieciocho, diecinueve
+20 | vinte | veinte
+# 7 | Tens and beyond
+= number | *Brazilian | Spanish
+21 | vinte e um | veintiuno
+30, 40, 50 | trinta, quarenta, cinquenta | treinta, cuarenta, cincuenta
+60, 70 | sessenta, setenta | sesenta, setenta
+80, 90 | oitenta, noventa | ochenta, noventa
+100 | cem | cien
+135 | cento e trinta e cinco | ciento treinta y cinco
+200 | duzentos, duzentas | doscientos, doscientas
+1000 | mil | mil
+> “E” joins hundreds, tens and units, even where Spanish adds nothing: cento e um = ciento uno.
+# 8 | Days of the week
+= English | *Brazilian | Spanish
+Monday | segunda-feira | lunes
+Tuesday | terça-feira | martes
+Wednesday | quarta-feira | miércoles
+Thursday | quinta-feira | jueves
+Friday | sexta-feira | viernes
+Saturday | sábado | sábado
+Sunday | domingo | domingo
+> “On Monday” is na segunda, and “on Saturday” is no sábado.
+# 8 | What time is it?
+= English | *Brazilian | Spanish
+What time is it? | Que horas são? | ¿Qué hora es?
+It's one o'clock. | É uma hora. | Es la una.
+It's half past two. | São duas e meia. | Son las dos y media.
+It's ten to five. | São dez para as cinco. | Son las cinco menos diez.
+at three | às três | a las tres
+at noon | ao meio-dia | a mediodía
+at midnight | à meia-noite | a medianoche
+# 9 | Hay is tem
+= English | *spoken | *written | Spanish
+there is coffee | tem café | há café | hay café
+there was a problem | tinha um problema | havia um problema | había un problema
+two years ago | faz dois anos | há dois anos | hace dos años
+# 9 | Conjunctions
+= English | *Brazilian | Spanish
+and | e | y
+or | ou | o
+but | mas | pero
+because | porque | porque
+if | se | si
+that | que | que
+so | então | entonces
+also | também | también
+neither | também não | tampoco
+although | embora | aunque
+# 10 | These words change gender
+= English | *Brazilian | Spanish
+milk | o leite | la leche
+salt | o sal | la sal
+honey | o mel | la miel
+blood | o sangue | la sangre
+nose | o nariz | la nariz
+colour | a cor | el color
+pain | a dor | el dolor
+bridge | a ponte | el puente
+tree | a árvore | el árbol
+trip | a viagem | el viaje
+> Water is simple: a água, without the Spanish el agua.
+# 11 | Polite requests
+= English | *Brazilian | Spanish
+I'd like... | eu queria... | quisiera...
+could you give me...? | você pode me dar...? | ¿me puede dar...?
+could I...? | eu poderia...? | ¿podría...?
+the bill, please | a conta, por favor | la cuenta, por favor
+how much is it? | quanto custa? | ¿cuánto cuesta?
+can I pay by card? | posso pagar com cartão? | ¿puedo pagar con tarjeta?
+I'm just looking | estou só olhando | solo estoy mirando
+> Eu queria is literally “I wanted”. It sounds polite, just like quería or quisiera.
+# 12 | How Spanish letters change in Portuguese
+= change | Spanish | *Brazilian | English
+ll → ch | llave | chave | key
+ll → ch | lleno | cheio | full
+ll → ch | lluvia | chuva | rain
+h → f | hacer | fazer | to do
+h → f | hijo | filho | son
+j → lh | mujer | mulher | woman
+ñ → nh | sueño | sonho | dream
+ch → it | noche | noite | night
+ue → o | puerta | porta | door
+ie → e | tierra | terra | earth
+> The rules with exercises are in the Bridges tab.
+# 13 | Gender and number of adjectives
+= English | *masculine | *feminine | *masc. plural | *fem. plural
+new | novo | nova | novos | novas
+good | bom | boa | bons | boas
+bad | mau | má | maus | más
+big | grande | grande | grandes | grandes
+easy | fácil | fácil | fáceis | fáceis
+> Mau sounds like mal (“badly”). In everyday speech you'll hear ruim more often, and it doesn't change for gender.
+# 13 | Comparison
+= English | *Brazilian | Spanish
+taller than | mais alto do que | más alto que
+less expensive than | menos caro do que | menos caro que
+better | melhor | mejor
+worse | pior | peor
+bigger | maior | mayor, más grande
+smaller | menor | menor, más pequeño
+the tallest | o mais alto | el más alto
+very good | muito bom | muy bueno
+# 14 | Tener hambre is estar com fome
+= English | *Brazilian | Spanish
+I'm hungry | estou com fome | tengo hambre
+I'm thirsty | estou com sede | tengo sed
+I'm sleepy | estou com sono | tengo sueño
+I'm cold | estou com frio | tengo frío
+I'm hot | estou com calor | tengo calor
+I'm scared | estou com medo | tengo miedo
+I'm in a hurry | estou com pressa | tengo prisa
+I have a headache | estou com dor de cabeça | me duele la cabeza
+> Age stays with ter: tenho trinta anos, like tengo treinta años.
+# 15 | What I'm doing now: estar + -ndo
+= verb | *Brazilian | Spanish | English
+falar | estou falando | estoy hablando | I'm talking
+comer | estou comendo | estoy comiendo | I'm eating
+abrir | estou abrindo | estoy abriendo | I'm opening
+ir | estou indo | estoy yendo | I'm on my way
+> The ending is always regular: -ando, -endo, -indo.
+# 15 | Future: ir + infinitive
+= person | *Brazilian | Spanish
+eu | vou trabalhar | voy a trabajar
+você, ele, a gente | vai trabalhar | va a trabajar
+nós | vamos trabalhar | vamos a trabajar
+vocês, eles | vão trabalhar | van a trabajar
+> No “a” in the middle. This is the most common mistake for people who know Spanish.
+# 16 | -aje is -agem
+= English | *Brazilian | Spanish
+trip | a viagem | el viaje
+message | a mensagem | el mensaje
+garage | a garagem | el garaje
+language (speech) | a linguagem | el lenguaje
+luggage | a bagagem | el equipaje
+> They are all feminine, and the plural is -ens: as viagens.
+# 16 | Getting around
+= English | *Brazilian | Spanish
+by car | de carro | en coche
+by bus | de ônibus | en autobús
+by plane | de avião | en avión
+by train | de trem | en tren
+by metro | de metrô | en metro
+on foot | a pé | a pie
+# 17 | Where things are
+= English | *Brazilian | Spanish
+on top of | em cima de | encima de
+under | embaixo de | debajo de
+in front of | na frente de | delante de
+behind | atrás de | detrás de
+next to | ao lado de | al lado de
+near | perto de | cerca de
+far from | longe de | lejos de
+inside | dentro de | dentro de
+outside | fora de | fuera de
+between | entre | entre
+> De keeps merging: perto do hotel, longe da praia.
+# 17 | In this, of that
+= English | *em + | *de + | Spanish
+this | neste, nesta | deste, desta | en este, de este
+that | nesse, nessa | desse, dessa | en ese, de ese
+that, over there | naquele, naquela | daquele, daquela | en aquel, de aquel
+it, that (a thing) | nisso | disso | en eso, de eso
+# 18 | Past tense: what happened
+= person | *falar | *comer | *abrir | Spanish
+eu | falei | comi | abri | hablé, comí, abrí
+você, ele, a gente | falou | comeu | abriu | habló, comió, abrió
+nós | falamos | comemos | abrimos | hablamos, comimos, abrimos
+vocês, eles | falaram | comeram | abriram | hablaron, comieron, abrieron
+> It also replaces he hablado: já comi = ya he comido.
+# 18 | Irregular past
+= verb | *eu | *você, ele | *nós | *eles | Spanish (yo)
+ser, ir | fui | foi | fomos | foram | fui
+estar | estive | esteve | estivemos | estiveram | estuve
+ter | tive | teve | tivemos | tiveram | tuve
+fazer | fiz | fez | fizemos | fizeram | hice
+poder | pude | pôde | pudemos | puderam | pude
+querer | quis | quis | quisemos | quiseram | quise
+dizer | disse | disse | dissemos | disseram | dije
+vir | vim | veio | viemos | vieram | vine
+ver | vi | viu | vimos | viram | vi
+# 19 | Back then: how it was, what you used to do
+= person | *falar | *comer | *ser | *ter | Spanish
+eu | falava | comia | era | tinha | hablaba, comía, era, tenía
+você, ele, a gente | falava | comia | era | tinha | hablaba, comía, era, tenía
+nós | falávamos | comíamos | éramos | tínhamos | hablábamos, comíamos...
+vocês, eles | falavam | comiam | eram | tinham | hablaban, comían...
+> It is used just like hablaba, comía. Spanish -aba is -ava with a v.
+# 20 | The lost n and l
+= English | Spanish | *Brazilian | what vanished
+moon | luna | lua | n
+to have | tener | ter | n
+to come | venir | vir | n
+person | persona | pessoa | n
+sand | arena | areia | n
+good (feminine) | buena | boa | n
+sky | cielo | céu | l
+colour | color | cor | l
+pain | dolor | dor | l
+to go out | salir | sair | l
+to fly | volar | voar | l
+# 21 | Colours
+= English | *masculine | *feminine | Spanish
+red | vermelho | vermelha | rojo
+white | branco | branca | blanco
+black | preto | preta | negro
+yellow | amarelo | amarela | amarillo
+purple | roxo | roxa | morado
+green | verde | verde | verde
+blue | azul | azul | azul
+brown | marrom | marrom | marrón
+pink | rosa | rosa | rosa
+grey | cinza | cinza | gris
+orange | laranja | laranja | naranja
+> Plural: azuis, verdes, vermelhos. Rosa, cinza and laranja don't change for gender.
+# 22 | Commands and requests
+= verb | *to friends | *polite, on signs | Spanish
+falar | fala | fale | habla, hable
+mandar | manda | mande | manda, mande
+comer | come | coma | come, coma
+abrir | abre | abra | abre, abra
+fazer | faz | faça | haz, haga
+dizer | diz | diga | di, diga
+vir | vem | venha | ven, venga
+ir | vai | vá | ve, vaya
+> For the negative just put não in front: não fala isso! The polite forms are like the ones for usted.
+# 23 | Directions
+= English | *Brazilian | Spanish
+to the right | à direita | a la derecha
+to the left | à esquerda | a la izquierda
+straight ahead | reto, em frente | todo recto
+on the corner | na esquina | en la esquina
+turn | vira | gira, dobla
+cross the street | atravessa a rua | cruza la calle
+to the end of the street | até o fim da rua | hasta el final de la calle
+is it far from here? | é longe daqui? | ¿está lejos de aquí?
+# 23 | -ería is -aria
+= English | *Brazilian | Spanish
+bakery | a padaria | la panadería
+bookshop | a livraria | la librería
+cake shop | a confeitaria | la pastelería
+laundry | a lavanderia | la lavandería
+butcher's | o açougue | la carnicería
+> Lavanderia keeps -eria, and the butcher's has a word of its own.
+# 24 | Three ways to “play”
+= verb | when | *example | Spanish
+jogar | sports, cards, games | jogar futebol | jugar al fútbol
+tocar | instruments, music | tocar violão | tocar la guitarra
+brincar | children's play, jokes | brincar com o cachorro | jugar con el perro
+> Jogar also means “to throw”: jogar fora is “to throw away”.
+# 25 | Trickier feminine forms
+= English | *masculine | *feminine | Spanish
+hard-working | trabalhador | trabalhadora | trabajador, trabajadora
+English | inglês | inglesa | inglés, inglesa
+Brazilian | brasileiro | brasileira | brasileño, brasileña
+Polish | polonês | polonesa | polaco, polaca
+German | alemão | alemã | alemán, alemana
+European | europeu | europeia | europeo, europea
+good | bom | boa | bueno, buena
+> Words in -e, -z and -l usually don't change: inteligente, feliz, legal.
+# 26 | Subjunctive: quero que...
+= verb | *eu, você, ele | *eles | Spanish
+falar | fale | falem | hable, hablen
+comer | coma | comam | coma, coman
+abrir | abra | abram | abra, abran
+ser | seja | sejam | sea, sean
+estar | esteja | estejam | esté, estén
+ter | tenha | tenham | tenga, tengan
+fazer | faça | façam | haga, hagan
+ir | vá | vão | vaya, vayan
+poder | possa | possam | pueda, puedan
+# 26 | After se and quando: a separate form
+= verb | *Brazilian | Spanish | English
+falar | se você falar | si hablas | if you speak
+querer | se você quiser | si quieres | if you want
+poder | quando eu puder | cuando pueda | when I can
+ter | se eu tiver tempo | si tengo tiempo | if I have time
+ir, ser | quando eu for | cuando vaya, cuando sea | when I go, when I am
+fazer | quando você fizer | cuando hagas | when you do
+vir | se ele vier | si viene | if he comes
+> It is built from the eles form in the past: quiseram without -am gives quiser.
+# 27 | Verbs that lose the reflexive pronoun
+= English | *Brazilian | Spanish
+I wake up | eu acordo | me despierto
+I get up | eu levanto | me levanto
+I sit down | eu sento | me siento
+I lie down | eu deito | me acuesto
+I remember | eu lembro | me acuerdo
+I forget | eu esqueço | me olvido
+my name is | eu me chamo | me llamo
+I feel | eu me sinto | me siento
+# 27 | Tomar does everything
+= English | *Brazilian | Spanish
+to take a shower | tomar banho | ducharse, bañarse
+to have breakfast | tomar café da manhã | desayunar
+to take medicine | tomar remédio | tomar un medicamento
+to be careful | tomar cuidado | tener cuidado
+to sunbathe | tomar sol | tomar el sol
+# 28 | Weather
+= English | *Brazilian | Spanish
+it's cold | está frio | hace frío
+it's hot | está calor | hace calor
+it's sunny | está sol | hace sol
+it's raining | está chovendo | está lloviendo
+it's windy | está ventando | hace viento
+it's cloudy | está nublado | está nublado
+# 28 | Seasons in Brazil
+= English | *Brazilian | Spanish | months
+summer | o verão | el verano | December to March
+autumn | o outono | el otoño | March to June
+winter | o inverno | el invierno | June to September
+spring | a primavera | la primavera | September to December
+# 29 | Plural
+= ending | *one | *many | Spanish
+vowel | casa | casas | casas
+-r, -z, -s | flor, luz, mês | flores, luzes, meses | flores, luces, meses
+-m | homem | homens | hombres
+-al | animal | animais | animales
+-el | hotel | hotéis | hoteles
+-ol | sol | sóis | soles
+-il | fácil | fáceis | fáciles
+-ão | eleição | eleições | elecciones
+-ão | mão | mãos | manos
+-ão | pão | pães | panes
+> Not sure which -ão it is? Think in Spanish: -ones gives -ões, -anos gives -ãos, -anes gives -ães.
+# 30 | Must, have to, should
+= English | *Brazilian | Spanish
+I have to go | tenho que ir | tengo que ir
+I need to rest | preciso descansar | necesito descansar
+one has to pay | tem que pagar, é preciso pagar | hay que pagar
+you should sleep | você deveria dormir | deberías dormir
+it must be him | deve ser ele | debe de ser él
+no need | não precisa | no hace falta
+> Before a noun add de: preciso de ajuda. Before a verb, don't.
+# 30 | I would like, I could
+= verb | *eu, você, ele | *eles | Spanish
+gostar | gostaria | gostariam | me gustaría
+poder | poderia | poderiam | podría
+ser | seria | seriam | sería
+ter | teria | teriam | tendría
+fazer | faria | fariam | haría
+ir | iria | iriam | iría
+# 31 | How often
+= English | *Brazilian | Spanish
+always | sempre | siempre
+almost always | quase sempre | casi siempre
+often | muitas vezes | a menudo
+sometimes | às vezes | a veces
+rarely | raramente | rara vez
+never | nunca | nunca
+already | já | ya
+still, yet | ainda | todavía, aún
+not any more | não... mais | ya no
+> “I don't smoke any more” is eu não fumo mais. Mais goes at the end.
+# 31 | Ir embora: to leave
+= person | *Brazilian | Spanish
+eu | vou embora | me voy
+você, ele, a gente | vai embora | se va
+nós | vamos embora | nos vamos
+vocês, eles | vão embora | se van
+> Bora! is short for vamos embora and means “Let's go!”.
+# 32 | How to read prices
+= price | *Brazilian | Spanish
+R$ 1,50 | um real e cinquenta | un real con cincuenta
+R$ 10 | dez reais | diez reales
+R$ 99,90 | noventa e nove e noventa | noventa y nueve con noventa
+R$ 250 | duzentos e cinquenta reais | doscientos cincuenta reales
+R$ 1.500 | mil e quinhentos reais | mil quinientos reales
+# 32 | Hundreds
+= number | *Brazilian | Spanish
+200 | duzentos | doscientos
+300 | trezentos | trescientos
+400 | quatrocentos | cuatrocientos
+500 | quinhentos | quinientos
+600 | seiscentos | seiscientos
+700 | setecentos | setecientos
+800 | oitocentos | ochocientos
+900 | novecentos | novecientos
+> They change for gender just as in Spanish: duzentas pessoas.
+# 33 | Diminutives and augmentatives
+= word | *Brazilian | Spanish | English
+café | cafezinho | cafecito | a nice little coffee
+pouco | pouquinho | poquito | a tiny bit
+casa | casinha | casita | little house
+pão | pãozinho | panecillo | bread roll
+rápido | rapidinho | rapidito | real quick
+beijo | beijinho | besito | little kiss
+carro | carrão | cochazo | a hell of a car
+> After -ão, a stressed vowel or a consonant a z slips in: -zinho.
+# 34 | At the doctor's
+= English | *Brazilian | Spanish
+I feel ill | estou passando mal | me siento mal
+it hurts here | dói aqui | me duele aquí
+I have a fever | estou com febre | tengo fiebre
+I have a cough | estou com tosse | tengo tos
+since yesterday | desde ontem | desde ayer
+for three days | há três dias | desde hace tres días
+I'm allergic to... | sou alérgico a... | soy alérgico a...
+I need a doctor | preciso de um médico | necesito un médico
+# 35 | Por or para
+= sense | preposition | *example | Spanish
+for whom | para | É para você. | Es para ti.
+where to | para | Vou para casa. | Voy a casa.
+what for | para | para aprender | para aprender
+why | por | por isso | por eso
+which way | por | pela praia | por la playa
+for how much | por | por dez reais | por diez reales
+how often | por | duas vezes por dia | dos veces al día
+> The split is the same as in Spanish. One difference: “home” as a direction is para casa, not a casa.
+# 36 | Same word, different meaning
+= word | in Spanish | in Brazilian | *for the Spanish sense say
+polvo | dust | octopus | poeira, pó
+presunto | alleged | ham | suposto
+exquisito, esquisito | exquisite | weird | delicioso
+propina | tip | bribe | gorjeta
+largo | long | wide | longo, comprido
+vaso | glass | vase, flowerpot | copo
+oficina | office | workshop, garage | escritório
+apellido, apelido | surname | nickname | sobrenome
+rato | a while | rat | momento
+salsa | sauce | parsley | molho
+cena | dinner | scene | jantar
+acordar | to agree on | to wake up | combinar
+borracha | drunk (woman) | rubber, eraser | bêbada
+# 37 | The jumping vowel
+= verb | *eu | *você, ele | *nós | Spanish (yo, él)
+dormir | durmo | dorme | dormimos | duermo, duerme
+seguir | sigo | segue | seguimos | sigo, sigue
+sentir | sinto | sente | sentimos | siento, siente
+mentir | minto | mente | mentimos | miento, miente
+servir | sirvo | serve | servimos | sirvo, sirve
+fugir | fujo | foge | fugimos | huyo, huye
+subir | subo | sobe | subimos | subo, sube
+descobrir | descubro | descobre | descobrimos | descubro, descubre
+> Just remember eu: i or u. In the other persons e or o comes back.
+# 37 | Small changes in eu
+= verb | *eu | *você, ele | Spanish (yo)
+pedir (to ask for) | peço | pede | pido
+ouvir (to hear) | ouço | ouve | oigo
+perder (to lose) | perco | perde | pierdo
+trazer (to bring) | trago | traz | traigo
+sair (to go out) | saio | sai | salgo
+ler (to read) | leio | lê | leo
+ver (to see) | vejo | vê | veo
+dar (to give) | dou | dá | doy
+vir (to come) | venho | vem | vengo
+# 38 | Verbs and their prepositions
+= English | *Brazilian | Spanish
+to like | gostar de | gustar
+to need | precisar de | necesitar
+to remember | lembrar de | acordarse de
+to forget | esquecer de | olvidarse de
+to think about | pensar em | pensar en
+to trust | confiar em | confiar en
+to believe in | acreditar em | creer en
+to dream about | sonhar com | soñar con
+to marry | casar com | casarse con
+to fall in love with | se apaixonar por | enamorarse de
+> The preposition merges with the article: gosto do Brasil, penso no trabalho.
+# 39 | Participles: done, written
+= verb | *participle | Spanish | English
+falar | falado | hablado | spoken
+comer | comido | comido | eaten
+fazer | feito | hecho | done, made
+dizer | dito | dicho | said
+ver | visto | visto | seen
+escrever | escrito | escrito | written
+abrir | aberto | abierto | open
+pôr | posto | puesto | put
+pagar | pago | pagado | paid
+ganhar | ganho | ganado | won
+> The passive is as in Spanish: foi feito no Brasil = fue hecho en Brasil. “He had done” is tinha feito, that is había hecho.
+# 40 | All the tenses on one verb
+= when | *Brazilian | Spanish | English
+usually | eu falo | hablo | I speak
+right now | eu estou falando | estoy hablando | I'm speaking
+yesterday | eu falei | hablé, he hablado | I spoke
+back then | eu falava | hablaba | I used to speak
+even earlier | eu tinha falado | había hablado | I had spoken
+tomorrow | eu vou falar | voy a hablar | I'm going to speak
+what if | eu falaria | hablaría | I would speak
+quero que... | eu fale | hable | (that) I speak
+quando, se... | eu falar | hable, hablo | when I speak
+> For everyday conversation the first four plus vou falar are enough.

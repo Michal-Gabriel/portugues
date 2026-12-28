@@ -1,0 +1,86 @@
+o|the (el), him, it
+a|the (la), to, her
+os|the (los)
+as|the (las)
+ao|to the, at the (a + o), like al
+aos|to the (a + os), like a los
+à|to the, at the (a + a), like a la
+às|at (the hour), to the (a + as), like a las
+pelo|through, along, for the (por + o)
+pela|through, along, for the (por + a)
+pelos|through, along, for the (por + os)
+pelas|through, along, for the (por + as)
+brasil|Brazil
+polônia|Poland
+argentina|Argentina
+favor|favour; por favor is “please”
+ana|a name
+paulo|a name; São Paulo
+são|saint (in names); also “are”
+pedro|a name
+zé|short for José
+pelé|the legendary footballer
+recife|a city in Brazil
+ipanema|a district of Rio
+significa|means (significar)
+reais|reais, plural of real
+atende|sees, serves (atender)
+fresco|fresh
+meio-dia|noon, like mediodía
+acesa|on, lit (acender)
+terceiro|third
+doendo|hurting (doer)
+dói|hurts (doer)
+cima|top; em cima is “on top”
+frente|front; na frente is “in front”
+janeiro|January
+maio|May
+outubro|October
+elevador|lift, elevator
+linda|beautiful (lindo)
+preferida|favourite
+wi-fi|wi-fi
+aplicativo|app
+piano|piano
+antiga|old, ancient (antigo)
+bar|bar
+pura|pure (puro)
+cantor|singer
+prima|cousin (female)
+frita|fried (frito)
+maduro|ripe
+brasileiro|Brazilian
+brasileira|Brazilian (woman)
+alegre|cheerful
+avisar|to warn, let know
+pena|pity; valer a pena is “to be worth it”
+sexta|Friday, for short
+além|beyond; além disso is “besides”
+repente|de repente is “suddenly”
+total|total
+corredor|corridor
+joelho|knee, like rodilla
+rara|rare (raro)
+fundo|deep, bottom
+final|final
+exceção|exception
+progresso|progress
+detalhes|details
+político|politician
+arquivo|file
+cá|here
+dezoito|eighteen
+moderna|modern
+muro|wall (outside)
+chá|tea
+anel|ring
+manga|mango
+odeio|I hate (odiar)
+azul|blue
+falta|lack, foul
+carta|letter
+novos|new
+grandes|big
+português|Portuguese
+pintou|painted (pintar)
+andamos|we walk (andar)
